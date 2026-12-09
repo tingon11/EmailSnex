@@ -1,0 +1,65 @@
+# EmailSnex — file da non versionare
+
+# --- impostazioni personali: contengono le chiavi API ---
+config.json
+config.json.tmp
+config*.json.bak
+*.local.json
+.env
+.env.*
+
+# --- dati scaricati dall'app (DB-IP, liste di reputazione, reti cloud, mappa) ---
+data/
+*.mmdb
+
+# --- report ed export (HTML, PDF, JSON, IOC STIX/MISP, allegati salvati) ---
+captures/
+
+# --- email reali analizzate: possono contenere dati personali ---
+GARBAGE/
+*.eml
+*.msg
+*.emlx
+*.mbox
+# ...tranne le email di esempio del progetto
+!samples/
+!samples/**
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- ambienti virtuali ---
+.venv/
+venv/
+env/
+
+# --- build (PyInstaller) ---
+build/
+dist/
+*.spec
+
+# --- log e file temporanei ---
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.mailsnex-write-test
+
+# --- IDE ---
+.idea/
+.vscode/
+*.iml
+
+# --- sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini

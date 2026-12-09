@@ -1,0 +1,53 @@
+Return-Path: <bounce-77@mailer.srv-notify.top>
+Delivered-To: mario.rossi@example.it
+Received: from mx.example.it (localhost [127.0.0.1])
+	by mbox.example.it (Postfix) with LMTP id 9F2C21A0042
+	for <mario.rossi@example.it>; Mon,  4 Nov 2024 10:02:11 +0100 (CET)
+Received: from srv1.hosting-cheap.net (srv1.hosting-cheap.net [185.220.101.4])
+	(using TLSv1.2 with cipher ECDHE-RSA-AES256-GCM-SHA384 (256/256 bits))
+	by mx.example.it (Postfix) with ESMTPS id 4XjK2m1R7vz9sQ
+	for <mario.rossi@example.it>; Mon,  4 Nov 2024 10:02:09 +0100 (CET)
+Received: from [10.0.0.23] (port=51234 helo=WIN-7QK2L)
+	by srv1.hosting-cheap.net with esmtpsa (TLS1.2) tls TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+	(Exim 4.96.2)
+	(envelope-from <bounce-77@mailer.srv-notify.top>)
+	id 1t8XyZ-0001aB-2c
+	for mario.rossi@example.it; Mon, 04 Nov 2024 09:05:40 +0000
+Authentication-Results: mx.example.it; spf=fail smtp.mailfrom=srv-notify.top; dkim=none; dmarc=fail (p=reject dis=none) header.from=paypal.com
+X-PHP-Originating-Script: 1001:mailer.php
+X-Mailer: PHPMailer 6.8.0 (https://github.com/PHPMailer/PHPMailer)
+From: "PayPal Servizio Clienti service@paypal.com" <service@paypa1-secure.com>
+Reply-To: assistenza.paypal@gmail.com
+To: mario.rossi@example.it
+Subject: =?UTF-8?Q?Il_tuo_account_=C3=A8_stato_limitato_-_azione_richiesta?=
+Date: Mon, 4 Nov 2024 12:30:00 +0000
+Message-ID: <20241104093001.4711@WIN-7QK2L>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----=_Part_01"
+
+------=_Part_01
+Content-Type: multipart/alternative; boundary="----=_Part_02"
+
+------=_Part_02
+Content-Type: text/plain; charset=UTF-8
+
+Gentile cliente, il tuo account e' stato limitato. Verifica il tuo account entro 24 ore: https://bit.ly/3xYzPp
+------=_Part_02
+Content-Type: text/html; charset=UTF-8
+
+<html><body><p>Gentile cliente,</p><p>il tuo account &egrave; stato limitato. <b>Verifica il tuo account entro 24 ore</b>
+altrimenti verr&agrave; sospeso.</p>
+<p><a href="http://paypal.com.login-verify.srv-notify.top/signin?id=8812">https://www.paypal.com/it/signin</a></p>
+<p><a href="http://45.133.1.20/pp/confirm.php">Conferma i tuoi dati</a></p>
+<div style="display:none">ciao amico newsletter offerte</div>
+<img src="http://track.srv-notify.top/o.gif?u=8812" width="1" height="1">
+</body></html>
+------=_Part_02--
+
+------=_Part_01
+Content-Type: application/octet-stream; name="Ricevuta_PayPal.pdf.exe"
+Content-Disposition: attachment; filename="Ricevuta_PayPal.pdf.exe"
+Content-Transfer-Encoding: base64
+
+TVqQAAMAAAAEAAAA//8AALgAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAA4fug4AtAnNIbgBTM0h
+------=_Part_01--

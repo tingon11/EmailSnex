@@ -1,0 +1,78 @@
+EmailSnex
+Copyright (C) 2026 Andrea Cumini <andrea@osintinfo.net> - www.osintinfo.net
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version, with the additional terms below. See the LICENSE file for the full
+text of the GNU General Public License.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+SPDX-License-Identifier: GPL-3.0-or-later (with additional terms under section 7)
+
+===============================================================================
+ADDITIONAL TERMS UNDER SECTION 7 OF THE GNU GPL VERSION 3
+===============================================================================
+
+As permitted by section 7 of the GNU General Public License version 3, the
+following additional terms apply to EmailSnex and to every work based on it.
+They are part of the license of this program and must be kept with it.
+
+1. Author attribution (section 7, paragraph b)
+
+   Anyone who conveys EmailSnex, in source or object form, modified or not,
+   must preserve the following author attribution and legal notices:
+
+       EmailSnex
+       Copyright (C) 2026 Andrea Cumini <andrea@osintinfo.net> - www.osintinfo.net
+
+   a) in the source files that contain them;
+   b) in the "Information and licenses" window of the program (its Appropriate
+      Legal Notices, as defined in section 0), or, if a modified version has
+      no such window, in an equivalent place of its user interface that is
+      reachable from the main window and shows the license notice;
+   c) in the NOTICE and README files distributed with the program.
+
+   New authors may add their own names and notices next to the original ones.
+
+2. Marking of modified versions (section 7, paragraph c)
+
+   A modified version must be marked in reasonable ways as different from the
+   original version, for example by stating in the About window and in the
+   README that it is a modified version and who modified it. It must not be
+   presented as the original EmailSnex or as endorsed by the original author.
+
+These terms do not restrict the use, study, copying, modification or
+distribution of the program in any other way. Third-party components keep their
+own licenses (see THIRD_PARTY_NOTICES.md); these additional terms apply only to
+the parts of EmailSnex written by its author.
+
+===============================================================================
+Independent implementations
+===============================================================================
+
+The SPF (RFC 7208), DKIM (RFC 6376), DMARC (RFC 7489) and ARC (RFC 8617)
+checks, the DNS client and the MaxMind DB reader are written from scratch in
+this repository from the public specifications.
+
+===============================================================================
+Required attributions for data used by EmailSnex
+===============================================================================
+
+* IP Geolocation by DB-IP - https://db-ip.com
+  DB-IP City Lite / ASN Lite databases, licensed under the Creative Commons
+  Attribution 4.0 International License (CC BY 4.0).
+  The databases are downloaded by the user at runtime and are not
+  redistributed with EmailSnex.
+
+* Made with Natural Earth. Free vector and raster map data
+  @ naturalearthdata.com (public domain).
+
+* Public Suffix List (https://publicsuffix.org), Mozilla Public License 2.0,
+  downloaded by the user at runtime.
+
+Full list of third-party components, data, services, licenses and terms:
+THIRD_PARTY_NOTICES.md

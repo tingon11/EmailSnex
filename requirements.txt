@@ -1,0 +1,23 @@
+# EmailSnex - Python dependencies (Python 3.10 or newer)
+# Install everything:   pip install -r requirements.txt
+# Licenses of every package: THIRD_PARTY_NOTICES.md
+
+# --- required ---
+customtkinter>=5.2    # user interface (MIT)
+pillow>=10.0          # images and map (MIT-CMU)
+
+# --- optional (recommended): EmailSnex works without them, with fewer features ---
+dnspython>=2.4        # DNS through the Windows/system resolver; without it: built-in UDP/TCP/DoH client (ISC)
+extract-msg>=0.48     # complete Outlook .msg files; without it: reduced reading with olefile (GPL-3.0)
+olefile>=0.46         # fallback .msg reader and Office documents (BSD-2-Clause)
+cryptography>=41      # DKIM Ed25519 and fast RSA; without it: RSA in pure Python, no Ed25519 (Apache-2.0 / BSD-3-Clause)
+oletools>=0.60        # deep analysis: VBA/XLM macros, DDE, OLE objects in Office attachments (BSD-2-Clause)
+zxing-cpp>=2.2        # deep analysis: QR codes in attached images and PDFs (Apache-2.0)
+certifi>=2023.7       # up-to-date CA certificates for the online services, e.g. abuse.ch on Windows (MPL-2.0)
+
+# --- optional alternatives to zxing-cpp for QR codes (not needed if zxing-cpp is installed) ---
+# opencv-python>=4.8  # (Apache-2.0)
+# pyzbar>=0.1.9       # needs the zbar library (MIT + LGPL-2.1)
+
+# --- only to build the Windows .exe (tools/build_exe.py) ---
+# pyinstaller>=6.0    # (GPL-2.0-or-later with bootloader exception)
